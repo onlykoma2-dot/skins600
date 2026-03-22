@@ -1,0 +1,16 @@
+{
+  "skins": [
+    {"id":1,"name":"FreeFire_Skin_1","url":"https://yourdomain.com/skins600/skin1.png"},
+    {"id":2,"name":"FreeFire_Skin_2","url":"https://yourdomain.com/skins600/skin2.png"},
+    {"id":3,"name":"FreeFire_Skin_3","url":"https://yourdomain.com/skins600/skin3.png"},
+    {"id":4,"name":"FreeFire_Skin_4","url":"https://yourdomain.com/skins600/skin4.png"},
+    {"id":5,"name":"FreeFire_Skin_5","url":"https://yourdomain.com/skins600/skin5.png"},
+    {"id":6,"name":"FreeFire_Skin_6","url":"https://yourdomain.com/skins600/skin6.png"},
+    {"id":7,"name":"FreeFire_Skin_7","url":"https://yourdomain.com/skins600/skin7.png"},
+    {"id":8,"name":"FreeFire_Skin_8","url":"https://yourdomain.com/skins600/skin8.png"},
+    {"id":9,"name":"FreeFire_Skin_9","url":"https://yourdomain.com/skins600/skin9.png"},
+    {"id":10,"name":"FreeFire_Skin_10","url":"https://yourdomain.com/skins600/skin10.png"},
+    ...
+    {"id":600,"name":"FreeFire_Skin_600","url":"https://yourdomain.com/skins600/skin600.png"}
+  ]
+}
